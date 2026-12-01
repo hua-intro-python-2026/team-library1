@@ -1,4 +1,4 @@
-name="Maria"
+name="Maria Korre"
 job="agronomist"
 project="web applications"
 
