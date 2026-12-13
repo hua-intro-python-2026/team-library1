@@ -1,3 +1,7 @@
 def loans_of(loans, member):
     """Return a new list with the loans of member, in the same order. [] if none."""
-    ...
+    result = []
+    for loan in loans:
+        if loan.get("member") == member:
+            result.append(loan)
+    return result
